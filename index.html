@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tathya Bhatt, applied research engineer</title>
+<meta name="description" content="Tathya Bhatt is an applied research engineer at Williams Sonoma working on multimodal generative models, computer vision, 3D generation and robotics perception.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=34">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <div class="container bar__in">
+    <a class="bar__name" href="#top">Tathya Bhatt</a>
+    <nav class="bar__links" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+    </nav>
+    <a class="btn btn--sm" href="mailto:tathyab@terpmail.umd.edu">Email me</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top" aria-labelledby="hero-head">
+  <canvas class="hero__cloud" data-cloud="hero" role="img" aria-label="A lidar scan generated in the browser: a site with a road and a building going up, two cars and a pedestrian detected in blue"></canvas>
+  <div class="container hero__in">
+    <div class="hero__text">
+      <h1 id="hero-head">Teaching machines to perceive and reimagine the world.</h1>
+      <p class="lead">Hi, I’m Tathya. Applied research engineer working across computer vision, 3D and generative AI.</p>
+      <div class="actions">
+        <!-- resume: rebuilt from ai_claude.tex with the phone line removed -->
+        <a class="btn" href="Tathya_Bhatt_Resume.pdf" target="_blank" rel="noopener">Resume <span class="visually-hidden">(PDF, opens in a new tab)</span></a>
+        <a class="btn btn--line" href="https://linkedin.com/in/tathyab/">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section about" id="about" aria-labelledby="about-head">
+  <div class="container about__in">
+    <div class="about__text">
+      <h2 id="about-head">About</h2>
+      <p>I started in robotics: perception for a Spot robot in the DARPA Triage Challenge, and vision-language pipelines that let a robot arm pick what it is told to. Today I work on the other side of the loop, training generative models that place products into new scenes, plan rooms and turn images into 3D assets.</p>
+      <p>What ties it together is getting research to run in production: a training objective written for the problem, evaluation people can trust, and systems that serve real traffic.</p>
+    </div>
+    <div class="about__me">
+      
+        <figure class="portrait"><img src="photo.jpg" alt="Tathya Bhatt, smiling, with the Bay Bridge and the San Francisco skyline behind him" width="800" height="800" loading="lazy" decoding="async"></figure>
+      <p class="status"><span class="status__dot" aria-hidden="true"></span>Currently @ Williams Sonoma</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--rule" id="experience" aria-labelledby="exp-head">
+  <div class="container">
+    <div class="section__head">
+      <h2 id="exp-head">Where I have worked</h2>
+      <p class="section__note">Four roles since 2024. Open a row for what I did there.</p>
+    </div>
+    <div class="index">
+      <details class="role" name="role" open>
+        <summary class="role__row"><h3 class="role__org">Applied Research Engineer</h3><span class="role__what"><span class="role__at">@ Williams Sonoma</span><span class="role__when"><span class="num">2025</span> to now</span><span class="now">Current</span></span><span class="role__toggle" aria-hidden="true"></span></summary>
+        <div class="role__case">
+          <ul class="points">
+            <li>Designed a depth-aware, spatially weighted diffusion fine-tuning objective for rectified-flow models, so a product can be placed into a new scene without its background leaking in.</li>
+            <li>Fine-tuned about 16M parameters of a 32B-parameter model with DoRA.</li>
+            <li>Built an agentic floor-plan system serving 400 requests a minute, each layout under 30 seconds, rolled out across North America.</li>
+          </ul>
+          <dl class="marks">
+            <div><dt>3D assets generated</dt><dd>1M+</dd></div>
+            <div><dt>Faster asset validation</dt><dd>95%</dd></div>
+          </dl>
+        </div>
+      </details>
+      <details class="role" name="role">
+        <summary class="role__row"><h3 class="role__org">Founding Research Engineer, Computer Vision</h3><span class="role__what"><span class="role__at">@ MyVisionLabs</span><span class="role__when"><span class="num">2025</span></span></span><span class="role__toggle" aria-hidden="true"></span></summary>
+        <div class="role__case">
+          <ul class="points">
+            <li>Built the company’s first golf pose estimation and swing-error model on OpenMMLab, and cut iteration cycles from four weeks to two.</li>
+            <li>Set the technical strategy for the first release and deployed the launch models, working directly with golf coaches.</li>
+          </ul>
+          <dl class="marks">
+            <div><dt>Pose accuracy before</dt><dd>66%</dd></div>
+            <div><dt>After five iterations</dt><dd>80%</dd></div>
+          </dl>
+        </div>
+      </details>
+      <details class="role" name="role">
+        <summary class="role__row"><h3 class="role__org">Graduate Research Assistant</h3><span class="role__what"><span class="role__at">@ Maryland Robotics Center, DARPA Triage Challenge</span><span class="role__when"><span class="num">2024</span> to <span class="num">2025</span></span></span><span class="role__toggle" aria-hidden="true"></span></summary>
+        <div class="role__case">
+          <ul class="points">
+            <li>Fine-tuned ViT and CLIP classifiers with LoRA for casualty triage, and combined CLIP, ViT and LLaVA in a voting ensemble.</li>
+            <li>Built a ROS2 pipeline that synchronizes thermal imagery and LiDAR, and deployed quantized models on a Spot robot in rough terrain.</li>
+            <li>Led a 3D V-Net for Type B aortic dissection, the first proof of concept validated on real patient MRI.</li>
+          </ul>
+          <dl class="marks">
+            <div><dt>Detection mAP on the robot</dt><dd>+22%</dd></div>
+            <div><dt>Fewer missed detections</dt><dd>30%</dd></div>
+          </dl>
+        </div>
+      </details>
+      <details class="role" name="role">
+        <summary class="role__row"><h3 class="role__org">Robotics Software Intern</h3><span class="role__what"><span class="role__at">@ Mowito Robotics</span><span class="role__when"><span class="num">2024</span></span></span><span class="role__toggle" aria-hidden="true"></span></summary>
+        <div class="role__case">
+          <ul class="points">
+            <li>Built a vision-language-action pipeline for a UR10 arm: SAM segmentation into FoundationPose for zero-shot 6D pose, with a diffusion policy and ROS2 for closed-loop pick and place.</li>
+            <li>Added an LLM interface that turns a spoken instruction into a JSON task the robot can run.</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section section--well" id="projects" aria-labelledby="proj-head">
+  <div class="container">
+    <div class="section__head">
+      <h2 id="proj-head">Projects</h2>
+      <p class="section__note">Research and builds outside work, mostly perception.</p>
+    </div>
+    <ul class="projects">
+      <li>
+        <a class="proj" href="https://github.com/tathya7/Video-Temporal-Consistency-Analysis">
+        <div class="proj__name"><h3>CLIPGain</h3><p class="proj__meta"><span class="num">2024</span>, paper in editing</p></div>
+        <p class="proj__what">A reference-free metric for temporal consistency in video captioning, tested on six multimodal models. BERTScore rose from 0.825 to 0.904 as context grew from 4 to 16 frames.</p>
+        <ul class="tags" aria-label="Tools"><li>PyTorch</li><li>CLIP</li><li>Qwen2-VL</li><li>InternVL2</li></ul>
+      <svg class="proj__go" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </li>
+      <li>
+        <a class="proj" href="https://github.com/tathya7/TransUNet-based-Autonomous-Scene-Segmentation">
+        <div class="proj__name"><h3>Swin-UNet scene segmentation</h3><p class="proj__meta"><span class="num">2024</span></p></div>
+        <p class="proj__what">Driving-scene segmentation on KITTI, comparing a CNN U-Net, a TransUNet and a Swin Transformer U-Net.</p>
+        <ul class="tags" aria-label="Tools"><li>PyTorch</li><li>Swin Transformer</li><li>U-Net</li></ul>
+      <svg class="proj__go" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </li>
+      <li>
+        <a class="proj" href="https://github.com/tathya7/Project-Clearpath">
+        <div class="proj__name"><h3>Project Clearpath</h3><p class="proj__meta"><span class="num">2024</span></p></div>
+        <p class="proj__what">A real-time ROS2 perception system in C++ that detects and tracks debris for an autonomous ground vehicle, tested in Gazebo with CI.</p>
+        <ul class="tags" aria-label="Tools"><li>ROS2</li><li>C++</li><li>YOLO</li><li>DeepSORT</li></ul>
+      <svg class="proj__go" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </li>
+      <li>
+        <a class="proj" href="https://github.com/tathya7/Reinforcement-Learning-based-Mobile-Robot-Navigation-using-TD3">
+        <div class="proj__name"><h3>Robot navigation with TD3</h3><p class="proj__meta"><span class="num">2024</span></p></div>
+        <p class="proj__what">A mobile robot with a simulated Velodyne lidar learns to reach goals in Gazebo without collisions, trained with the TD3 reinforcement learning algorithm.</p>
+        <ul class="tags" aria-label="Tools"><li>ROS2</li><li>PyTorch</li><li>Gazebo</li><li>TD3</li></ul>
+      <svg class="proj__go" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </li>
+      <li>
+        <a class="proj" href="https://github.com/tathya7/Attention-based-VNET-for-3D-Segmentation">
+        <div class="proj__name"><h3>Attention-gated V-Net</h3><p class="proj__meta"><span class="num">2024</span></p></div>
+        <p class="proj__what">3D segmentation of Type B aortic dissection from MRI and CT volumes, scored with Dice.</p>
+        <ul class="tags" aria-label="Tools"><li>PyTorch</li><li>3D CNNs</li><li>SLURM</li></ul>
+      <svg class="proj__go" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </li>
+      <li>
+        <a class="proj" href="https://github.com/tathya7/3D-Reconstruction-using-Incremental-SfM">
+        <div class="proj__name"><h3>Structure from motion</h3><p class="proj__meta"><span class="num">2024</span></p></div>
+        <p class="proj__what">3D reconstruction from photographs: SIFT features, PnP, triangulation and bundle adjustment.</p>
+        <ul class="tags" aria-label="Tools"><li>Python</li><li>OpenCV</li></ul>
+      <svg class="proj__go" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </li>
+      <li>
+        <!-- no link yet: to make this a link, change the div to <a class="proj" href="URL"> and add the arrow svg from the rows above -->
+        <div class="proj">
+        <div class="proj__name"><h3>Multi-camera BEV segmentation</h3><p class="proj__meta"><span class="num">2024</span></p></div>
+        <p class="proj__what">360-degree bird’s-eye-view segmentation from six cameras on NuScenes, under limited compute.</p>
+        <ul class="tags" aria-label="Tools"><li>BEVFormer</li><li>PyTorch</li><li>CUDA</li></ul>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="skills" aria-labelledby="skills-head">
+  <div class="container">
+    <div class="section__head">
+      <h2 id="skills-head">Skills</h2>
+    </div>
+    <dl class="skills">
+      <div><dt>Generative models</dt><dd><ul class="tags"><li>Diffusion</li><li>Rectified flow</li><li>LoRA and DoRA</li><li>Reward modeling</li><li>Vision-language models</li></ul></dd></div>
+      <div><dt>Vision and 3D</dt><dd><ul class="tags"><li>Segmentation</li><li>Detection</li><li>Pose estimation</li><li>SAM</li><li>Image-to-3D</li><li>NeRF</li></ul></dd></div>
+      <div><dt>Robotics</dt><dd><ul class="tags"><li>ROS2</li><li>Gazebo</li><li>LiDAR and thermal fusion</li><li>Reinforcement learning</li></ul></dd></div>
+      <div><dt>Systems and languages</dt><dd><ul class="tags"><li>PyTorch</li><li>DDP and FSDP</li><li>ONNX</li><li>AWS</li><li>GCP</li><li>Docker</li><li>Python</li><li>C++</li></ul></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section section--well" id="education" aria-labelledby="edu-head">
+  <div class="container edu">
+    <div>
+      <h2 id="edu-head">Education</h2>
+      <dl class="degrees">
+        <div><dt>University of Maryland, College Park</dt><dd>Master of Engineering in Robotics</dd><dd class="degrees__meta"><span class="num">2023</span> to <span class="num">2025</span>, GPA <span class="num">3.9</span> of <span class="num">4.0</span></dd></div>
+        <div><dt>IITRAM, Ahmedabad</dt><dd>Bachelor of Technology</dd><dd class="degrees__meta"><span class="num">2019</span> to <span class="num">2023</span>, GPA <span class="num">8.3</span> of <span class="num">10.0</span></dd></div>
+      </dl>
+    </div>
+    <div>
+      <h2>Publications</h2>
+      <ul class="pubs">
+        <li><a href="http://tinyurl.com/tathyares1">In pursuit of sustainability in machining thin-walled α-titanium tubes</a><span>Sustainable Materials and Technologies</span></li>
+        <li><a href="http://tinyurl.com/tathyares2">Numerical investigation on a typical scramjet combustor using cavity floor H2 fuel injection</a><span>Acta Astronautica</span></li>
+      </ul>
+      <p class="pubs__more"><a href="https://scholar.google.com/citations?user=rJjGqQcAAAAJ&amp;hl=en">Google Scholar profile</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-head">
+  <div class="container contact__in">
+    <div>
+      <h2 id="contact-head">Let’s talk.</h2>
+      <p class="lead">Email reaches me fastest. LinkedIn and GitHub are below.</p>
+    </div>
+    <div class="contact__links">
+      <a class="contact__mail" href="mailto:tathyab@terpmail.umd.edu">tathyab@terpmail.umd.edu</a>
+      <div class="actions">
+        <a class="btn" href="mailto:tathyab@terpmail.umd.edu">Email me</a>
+        <a class="btn btn--line" href="https://linkedin.com/in/tathyab/">LinkedIn</a>
+        <a class="btn btn--line" href="https://github.com/tathya7">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="container foot__in">
+    <p>Tathya Bhatt, applied research engineer</p>
+    <p><a href="#top">Back to the top</a></p>
+  </div>
+</footer>
+
+<script src="scan.js?v=8"></script>
+</body>
+</html>

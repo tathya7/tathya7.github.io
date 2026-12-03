@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=34">
+<link rel="stylesheet" href="style.css?v=37">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -32,7 +32,7 @@
   <canvas class="hero__cloud" data-cloud="hero" role="img" aria-label="A lidar scan generated in the browser: a site with a road and a building going up, two cars and a pedestrian detected in blue"></canvas>
   <div class="container hero__in">
     <div class="hero__text">
-      <h1 id="hero-head">Teaching machines to perceive and reimagine the world.</h1>
+      <h1 id="hero-head">Teaching machines to reimagine the world.</h1>
       <p class="lead">Hi, I’m Tathya. Applied research engineer working across computer vision, 3D and generative AI.</p>
       <div class="actions">
         <!-- resume: rebuilt from ai_claude.tex with the phone line removed -->
@@ -41,6 +41,18 @@
       </div>
     </div>
   </div>
+  <nav class="hero__index" aria-label="On this page">
+    <div class="container">
+      <div class="index__rule" aria-hidden="true"><span class="index__glint"></span></div>
+      <div class="index__row">
+        <svg class="index__chev" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 6l5 4.5L13 6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <a class="index__link index__link--first" href="#about"><span class="index__num">01</span>About</a>
+        <a class="index__link" href="#experience"><span class="index__num">02</span>Experience</a>
+        <a class="index__link" href="#projects"><span class="index__num">03</span>Projects</a>
+        <a class="index__link" href="#education"><span class="index__num">04</span>Education</a>
+      </div>
+    </div>
+  </nav>
 </section>
 
 <section class="section about" id="about" aria-labelledby="about-head">
@@ -241,5 +253,23 @@
 </footer>
 
 <script src="scan.js?v=8"></script>
+<script>
+// scroll-spy: mark the bar link for the section under the bar; none while the hero is in view
+(() => {
+  const links = [...document.querySelectorAll(".bar__links a")];
+  const pairs = links.map(a => [a, document.querySelector(a.getAttribute("href"))]).filter(([, s]) => s);
+  let ticking = false;
+  const update = () => {
+    ticking = false;
+    const line = innerHeight * 0.35;
+    let current = null;
+    for (const [a, s] of pairs) if (s.getBoundingClientRect().top <= line) current = a;
+    for (const a of links) a === current ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current");
+  };
+  addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  addEventListener("resize", update);
+  update();
+})();
+</script>
 </body>
 </html>
